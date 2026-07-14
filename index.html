@@ -1,1 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+<title>MEDAK DISTRICT - KOWDIPALLY MANDAL</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,Helvetica,sans-serif;
+}
+
+body{
+background:#eef3f8;
+}
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:#0b5394;
+padding:15px 25px;
+color:#fff;
+box-shadow:0 2px 8px rgba(0,0,0,.25);
+}
+
+.logo{
+width:70px;
+height:70px;
+object-fit:contain;
+}
+
+.title{
+text-align:center;
+flex:1;
+}
+
+.title h1{
+font-size:30px;
+margin-bottom:5px;
+}
+
+.title h2{
+font-size:18px;
+font-weight:normal;
+}
+
+.search-box{
+width:95%;
+max-width:800px;
+margin:20px auto;
+}
+
+.search-box input{
+width:100%;
+padding:14px;
+font-size:17px;
+border:1px solid #ccc;
+border-radius:10px;
+outline:none;
+}
+
+.container{
+width:95%;
+max-width:1100px;
+margin:auto;
+padding-bottom:40px;
+}
+
+.place{
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:#fff;
+padding:15px;
+margin-bottom:15px;
+border-radius:10px;
+box-shadow:0 2px 6px rgba(0,0,0,.15);
+}
+
+.left{
+display:flex;
+align-items:center;
+gap:15px;
+}
+
+.icon{
+width:55px;
+height:55px;
+display:flex;
+justify-content:center;
+align-items:center;
+border-radius:50%;
+background:#dbeeff;
+font-size:28px;
+}
+
+.info h3{
+color:#0b5394;
+margin-bottom:5px;
+}
+
+.info p{
+color:#666;
+}
+
+.open-btn{
+background:#0b5394;
+color:#fff;
+padding:10px 18px;
+border-radius:8px;
+text-decoration:none;
+font-weight:bold;
+}
+
+footer{
+background:#0b5394;
+color:#fff;
+text-align:center;
+padding:15px;
+margin-top:30px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<img src="ou-logo.png" alt="OU Logo" class="logo">
+
+<div class="title">
+<h1>MEDAK DISTRICT</h1>
+<h2>KOWDIPALLY MANDAL</h2>
+</div>
+
+<img src="otbi-logo.png" alt="OTBI Logo" class="logo">
+
+</header>
+
+<div class="search-box">
+<input type="text" id="search" placeholder="Search Place..." onkeyup="searchPlaces()">
+</div>
+
+<div class="container" id="places">
+
+<!-- 1 -->
+<div class="place">
+<div class="left">
+<div class="icon">🚌</div>
+<div class="info">
+<h3>MED-KOW Bus Stand</h3>
+<p>Bus Stand</p>
+</div>
+</div>
+<a class="open-btn" href="https://www.google.com/maps?q=17.9061,78.20585" target="_blank">Open Map</a>
+</div>
+
+<!-- 2 -->
+<div class="place">
+<div class="left">
+<div class="icon">🏛️</div>
+<div class="info">
+<h3>MED-KOW MRO Office</h3>
+<p>MRO Office</p>
+</div>
+</div>
+<a class="open-btn" href="https://www.google.com/maps?q=17.9061,78.21386" target="_blank">Open Map</a>
+</div>
+
+<!-- 3 -->
+<div class="place">
+<div class="left">
+<div class="icon">🏫</div>
+<div class="info">
+<h3>MED-KOW ZPHS Girls</h3>
+<p>School</p>
+</div>
+</div>
+<a class="open-btn" href="https://www.google.com/maps?q=17.90307,78.20863" target="_blank">Open Map</a>
+</div>
+
+<!-- 4 -->
+<div class="place">
+<div class="left">
+<div class="icon">🏨</div>
+<div class="info">
+<h3>MED-KOW Amma Hotel</h3>
+<p>Hotel</p>
+</div>
+</div>
+<a class="open-btn" href="https://www.google.com/maps?q=17.90336,78.20607" target="_blank">Open Map</a>
+</div>
+
+<!-- 5 -->
+<div class="place">
+<div class="left">
+<div class="icon">🏛️</div>
+<div class="info">
+<h3>MED-KOW Zilla Parishad</h3>
+<p>Government Office</p>
+</div>
+</div>
+<a class="open-btn" href="https://www.google.com/maps?q=17.89999,78.20638" target="_blank">Open Map</a>
+</div>
+
+<!-- 6 -->
+<div class="place">
+<div class="left">
+<div class="icon">🏦</div>
+<div class="info">
+<h3>MED-KOW SBI</h3>
+<p>Bank</p>
+</div>
+</div>
+<a class="open-btn" href="https://www.google.com/maps?q=17.89949,78.20568" target="_blank">Open Map</a>
+</div>
+
+<!-- 7 -->
+<div class="place">
+<div class="left">
+<div class="icon">🥐</div>
+<div class="info">
+<h3>MED-KOW Sai Bakery</h3>
+<p>Bakery</p>
+</div>
+</div>
+<a class="open-btn" href="https://www.google.com/maps?q=17.90111,78.20647" target="_blank">Open Map</a>
+</div>
+
+<!-- 8 -->
+<div class="place">
+<div class="left">
+<div class="icon">🏛️</div>
+<div class="info">
+<h3>MED-KOW TTWURIES</h3>
+<p>Government Office</p>
+</div>
+</div>
+<a class="open-btn" href="https://www.google.com/maps?q=17.90343,78.2057" target="_blank">Open Map</a>
+</div>
+
+<!-- 9 -->
+<div class="place">
+<div class="left">
+<div class="icon">⛽</div>
+<div class="info">
+<h3>MED-KOW Indian Oil</h3>
+<p>Petrol Pump</p>
+</div>
+</div>
+<a class="open-btn" href="https://www.google.com/maps?q=17.89159,78.20796" target="_blank">Open Map</a>
+</div>
+
+<!-- 10 -->
+<div class="place">
+<div class="left">
+<div class="icon">🛒</div>
+<div class="info">
+<h3>MED-KOW Vasavi Kiranam</h3>
+<p>Grocery Store</p>
+</div>
+</div>
+<a class="open-btn" href="https://www.google.com/maps?q=17.89748,78.20668" target="_blank">Open Map</a>
+</div>
+  <!-- 11 -->
+<div class="place">
+<div class="left">
+<div class="icon">🏛️</div>
+<div class="info">
+<h3>MED-KOW Sri Laxmi Garden</h3>
+<p>Function Hall</p>
+</div>
+</div>
+<a class="open-btn" href="https://www.google.com/maps?q=17.90453,78.20713" target="_blank">Open Map</a>
+</div>
+
+<!-- 12 -->
+<div class="place">
+<div class="left">
+<div class="icon">💻</div>
+<div class="info">
+<h3>MED-KOW Sri Sai Digital</h3>
+<p>Digital Store</p>
+</div>
+</div>
+<a class="open-btn" href="https://www.google.com/maps?q=17.90163,78.20783" target="_blank">Open Map</a>
+</div>
+
+<!-- 13 -->
+<div class="place">
+<div class="left">
+<div class="icon">⛪</div>
+<div class="info">
+<h3>MED-KOW CSI Church</h3>
+<p>Church</p>
+</div>
+</div>
+<a class="open-btn" href="https://www.google.com/maps?q=17.90165,78.20906" target="_blank">Open Map</a>
+</div>
+
+<!-- 14 -->
+<div class="place">
+<div class="left">
+<div class="icon">⛽</div>
+<div class="info">
+<h3>MED-KOW Bharat Petrol Pump</h3>
+<p>Petrol Pump</p>
+</div>
+</div>
+<a class="open-btn" href="https://www.google.com/maps?q=17.89787,78.20598" target="_blank">Open Map</a>
+</div>
+
+<!-- 15 -->
+<div class="place">
+<div class="left">
+<div class="icon">🏥</div>
+<div class="info">
+<h3>MED-KOW Sai Teja Clinic</h3>
+<p>Clinic</p>
+</div>
+</div>
+<a class="open-btn" href="https://www.google.com/maps?q=17.89927,78.20576" target="_blank">Open Map</a>
+</div>
+
+<!-- 16 -->
+<div class="place">
+<div class="left">
+<div class="icon">☎️</div>
+<div class="info">
+<h3>MED-KOW BSNL Exchange</h3>
+<p>Telephone Exchange</p>
+</div>
+</div>
+<a class="open-btn" href="https://www.google.com/maps?q=17.89905,78.20562" target="_blank">Open Map</a>
+</div>
+
+<!-- 17 -->
+<div class="place">
+<div class="left">
+<div class="icon">☕</div>
+<div class="info">
+<h3>MED-KOW Tea Point</h3>
+<p>Tea Stall</p>
+</div>
+</div>
+<a class="open-btn" href="https://www.google.com/maps?q=17.89911,78.2068" target="_blank">Open Map</a>
+</div>
+
+<!-- 18 -->
+<div class="place">
+<div class="left">
+<div class="icon">🏧</div>
+<div class="info">
+<h3>MED-KOW SBI ATM</h3>
+<p>ATM</p>
+</div>
+</div>
+<a class="open-btn" href="https://www.google.com/maps?q=17.89939,78.20581" target="_blank">Open Map</a>
+</div>
+
+<!-- 19 -->
+<div class="place">
+<div class="left">
+<div class="icon">💡</div>
+<div class="info">
+<h3>MED-KOW Balaji Electrical</h3>
+<p>Electrical Shop</p>
+</div>
+</div>
+<a class="open-btn" href="https://www.google.com/maps?q=17.89847,78.20599" target="_blank">Open Map</a>
+</div>
+
+</div>
+
+<footer>
+<p>© 2026 Medak District - Kowdipally Mandal</p>
+<p>Developed using OU & OTBI Project Template</p>
+</footer>
+
+<script>
+function searchPlaces(){
+
+let input=document.getElementById("search").value.toLowerCase();
+let places=document.getElementsByClassName("place");
+
+for(let i=0;i<places.length;i++){
+
+let text=places[i].innerText.toLowerCase();
+
+if(text.indexOf(input)>-1){
+places[i].style.display="flex";
+}else{
+places[i].style.display="none";
+}
+
+}
+
+}
+</script>
+
+</body>
+</html>
